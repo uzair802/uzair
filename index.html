@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Uzair - Graphic Designer Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+              "primary-darker": "#0A2463",
+              "primary-lighter": "#3E92CC",
+              "text-light": "#1D1D1D",
+              "text-dark": "#F4F7F9",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Header -->
+<header class="sticky top-0 z-50 flex items-center justify-center w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-b border-gray-200 dark:border-gray-800" id="header">
+<nav class="flex items-center justify-between w-full max-w-6xl px-4 lg:px-6 py-3">
+<a class="flex items-center gap-2" href="#home">
+<div class="size-6 text-primary-darker dark:text-primary-lighter">
+<svg fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.001 2C6.478 2 2 6.478 2 12s4.478 10 10.001 10C17.524 22 22 17.522 22 12S17.524 2 12.001 2zM8.5 16.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm2-5a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm5.5 5.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm1-5.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"></path></svg>
+</div>
+<h2 class="text-xl font-bold tracking-tight text-primary-darker dark:text-primary-lighter">Uzair</h2>
+</a>
+<div class="hidden md:flex items-center gap-6 lg:gap-8">
+<a class="text-sm font-medium hover:text-primary-lighter dark:hover:text-primary-lighter transition-colors" href="#home">Home</a>
+<a class="text-sm font-medium hover:text-primary-lighter dark:hover:text-primary-lighter transition-colors" href="#about">About</a>
+<a class="text-sm font-medium hover:text-primary-lighter dark:hover:text-primary-lighter transition-colors" href="#experience">Experience</a>
+<a class="text-sm font-medium hover:text-primary-lighter dark:hover:text-primary-lighter transition-colors" href="#projects">Projects</a>
+<a class="text-sm font-medium hover:text-primary-lighter dark:hover:text-primary-lighter transition-colors" href="#skills">Skills</a>
+<a class="text-sm font-medium hover:text-primary-lighter dark:hover:text-primary-lighter transition-colors" href="#contact">Contact</a>
+</div>
+<button class="flex md:hidden min-w-[48px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-2 bg-primary-darker text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+</header>
+<main class="flex-1">
+<!-- Hero Section -->
+<section class="w-full py-20 md:py-32 lg:py-40 bg-white dark:bg-gray-900/50" id="home">
+<div class="container mx-auto px-4 md:px-6">
+<div class="grid gap-6 lg:grid-cols-2 lg:gap-12 xl:gap-16 items-center">
+<div class="flex flex-col justify-center space-y-4 text-center lg:text-left">
+<h1 class="text-4xl md:text-5xl lg:text-6xl font-black tracking-tighter text-primary-darker dark:text-white">Uzair - Creative Graphic Designer</h1>
+<p class="max-w-[600px] text-text-light/80 dark:text-text-dark/80 md:text-xl mx-auto lg:mx-0">Passionate about creating visually stunning and user-friendly designs that tell a story.</p>
+<a class="inline-flex items-center justify-center rounded-lg h-12 px-8 bg-primary-darker text-white text-base font-bold shadow-md hover:bg-primary-lighter transition-colors w-full sm:w-auto mx-auto lg:mx-0" href="#projects">
+                                View My Work
+                            </a>
+</div>
+<div class="w-full aspect-square lg:aspect-[4/3] bg-center bg-no-repeat bg-cover rounded-xl" data-alt="Abstract vibrant gradient showcasing design skills" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDfkipWywyRCvqZIRsHGNiD-oW7FWAUetryAxH1WN0j1M0ZTm0caMD_6bu6L74aEvuFJkdSeWUCPXYr814d1dFZKGEtDYiAXQBI-wHB7ttLa8NSS-K1nT8wjCjc-mQPAHbqbewfK-oPaDnDltEUD7B5ITwTvvxrJMf6saX2vdjARDCsw9BZeuSZiJPYF2JxlffWNIpEZnTSQfVHc-2liQGD91rmxHxfLZP2qmtiwtgU7uF2YC96PhySfKezXXJWH0WNK8VdrzzJHRk");'></div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="w-full py-16 md:py-24" id="about">
+<div class="container mx-auto px-4 md:px-6">
+<h2 class="text-3xl font-bold tracking-tighter text-center sm:text-4xl md:text-5xl mb-12 text-primary-darker dark:text-white">About Me</h2>
+<div class="grid gap-10 md:grid-cols-2 items-center">
+<div class="w-full aspect-square bg-center bg-no-repeat bg-cover rounded-xl" data-alt="Professional headshot of Uzair, the graphic designer" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA_d3bNmAz9f3B7Zd6KPAiVhIKIk-ucJaAF3G8iPZ-SAS6rpeK2w0ti4KIFpI8y8IzCdyw4bgaZbeD9pR95nOQ9bI1wbH-TNAhUNPS63uCfvl_mscmgeTIaBuyszymqbvBu2yP6TDuTUiEpG28UtfUqONwU6wwBVYhxtkcNMpsUVC7i69Gn5DR2qK88Y8cp4lZDUl8gCYsjWay6VY94muEgI5wpdfD8KiL4UbcHXfo3qRrqf-5OT5zJ79F8sjX1rWI21VklM5saQwg");'></div>
+<div class="space-y-4">
+<p class="text-base leading-relaxed md:text-lg">I'm Uzair, a graphic designer with a passion for crafting beautiful and effective visual solutions. My design philosophy is centered around clarity, simplicity, and a user-focused approach. I strive to create designs that not only look great but also communicate a clear message and solve real-world problems.</p>
+<p class="text-base leading-relaxed md:text-lg">With a strong foundation in design principles and a keen eye for detail, I enjoy bringing ideas to life through branding, UI/UX, and illustration.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience & Education Timeline -->
+<section class="w-full py-16 md:py-24 bg-white dark:bg-gray-900/50" id="experience">
+<div class="container mx-auto px-4 md:px-6">
+<h2 class="text-3xl font-bold tracking-tighter text-center sm:text-4xl md:text-5xl mb-12 text-primary-darker dark:text-white">Experience &amp; Education</h2>
+<div class="relative max-w-2xl mx-auto">
+<div class="absolute left-1/2 w-0.5 h-full bg-gray-300 dark:bg-gray-700 transform -translate-x-1/2"></div>
+<!-- Experience Item 1 -->
+<div class="relative mb-8">
+<div class="absolute w-4 h-4 bg-primary-lighter rounded-full left-1/2 top-1 transform -translate-x-1/2 border-4 border-white dark:border-gray-900/50"></div>
+<div class="ml-auto md:ml-0 md:mr-auto w-full md:w-[calc(50%-1.25rem)] bg-background-light dark:bg-background-dark p-4 rounded-lg shadow-sm">
+<h3 class="font-bold text-lg">Senior Graphic Designer</h3>
+<p class="text-sm text-text-light/70 dark:text-text-dark/70">Creative Inc. | 2020 - Present</p>
+<p class="mt-2 text-sm">Led branding projects, developed UI/UX for web and mobile, and mentored junior designers.</p>
+</div>
+</div>
+<!-- Education Item 1 -->
+<div class="relative mb-8">
+<div class="absolute w-4 h-4 bg-primary-lighter rounded-full left-1/2 top-1 transform -translate-x-1/2 border-4 border-white dark:border-gray-900/50"></div>
+<div class="ml-auto w-full md:w-[calc(50%-1.25rem)] bg-background-light dark:bg-background-dark p-4 rounded-lg shadow-sm">
+<h3 class="font-bold text-lg">Bachelor of Fine Arts in Graphic Design</h3>
+<p class="text-sm text-text-light/70 dark:text-text-dark/70">University of Art &amp; Design | 2016 - 2020</p>
+<p class="mt-2 text-sm">Graduated with honors, focusing on digital media and branding.</p>
+</div>
+</div>
+<!-- Experience Item 2 -->
+<div class="relative mb-8">
+<div class="absolute w-4 h-4 bg-primary-lighter rounded-full left-1/2 top-1 transform -translate-x-1/2 border-4 border-white dark:border-gray-900/50"></div>
+<div class="ml-auto md:ml-0 md:mr-auto w-full md:w-[calc(50%-1.25rem)] bg-background-light dark:bg-background-dark p-4 rounded-lg shadow-sm">
+<h3 class="font-bold text-lg">Graphic Design Intern</h3>
+<p class="text-sm text-text-light/70 dark:text-text-dark/70">Design Hub | 2019</p>
+<p class="mt-2 text-sm">Assisted with social media graphics, marketing materials, and client presentations.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section class="w-full py-16 md:py-24" id="projects">
+<div class="container mx-auto px-4 md:px-6">
+<h2 class="text-3xl font-bold tracking-tighter text-center sm:text-4xl md:text-5xl mb-12 text-primary-darker dark:text-white">Projects</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+<div class="group overflow-hidden rounded-xl bg-white dark:bg-gray-900/50 shadow-sm">
+<div class="w-full aspect-video bg-center bg-no-repeat bg-cover" data-alt="Thumbnail of a branding project for a coffee shop" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBpq8It2jp2oigzre6GyQ6jzSJ88BSxV4MpqglNopz6vp8PdZU6amhJesVTaRwL6kcFwKkrufuOWckzX8w6UqJgsUUpLUgZS3Kh9wIoAzlGQ2CjRz8Zk4WFwb5tKIXeIb59AlBSCdgRpz9HJGubM1G6-Te3DQ4P3GVspu4rN4iULi7YNUgc3PN9l-Eog7oEC4q2Sdc4yPJZcT_cp2SrPuvA13VE2jtf2yhJjKrDVVJS5nLxwf93FyiPIqcz1ZU6eYfbUKXebgXzZSw");'></div>
+<div class="p-4">
+<h3 class="font-bold text-lg">Urban Brews Branding</h3>
+<p class="text-sm text-text-light/70 dark:text-text-dark/70">Complete brand identity for a local coffee shop.</p>
+</div>
+</div>
+<div class="group overflow-hidden rounded-xl bg-white dark:bg-gray-900/50 shadow-sm">
+<div class="w-full aspect-video bg-center bg-no-repeat bg-cover" data-alt="Thumbnail of a mobile app UI design" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAPUj0t6NudnAzhcnq29D_cAJ3zXgmQiivXB0uSnEmPxQ0DTpTcRn89HpDgLY2ZLLXN6HEGWKnIEcxBNPZqUUQOuK4mz8Tx-ewk9rhME76HaoiFuptESR4v83DDQaHdgm-IzV3d0sJ4Q0fcFOv04IJ7b-UbitYSYhIa_8yyLMflka_YKABRFxzKrEjEsZ_m1GWbwesS8BfDYH3xIK_-eLExB61W8szuEbjcoxikdrNdzNoHO5XXWvwvc9tl3S9faZKGbNtPsujGkpk");'></div>
+<div class="p-4">
+<h3 class="font-bold text-lg">Fintech App UI/UX</h3>
+<p class="text-sm text-text-light/70 dark:text-text-dark/70">User interface design for a modern banking app.</p>
+</div>
+</div>
+<div class="group overflow-hidden rounded-xl bg-white dark:bg-gray-900/50 shadow-sm">
+<div class="w-full aspect-video bg-center bg-no-repeat bg-cover" data-alt="Thumbnail of a poster design for a music festival" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBRCy4bxqkgDYFErhnGn9hDfxGpts0jFS1dkXoMbIIJnFI7STBytlkvJeVBIS0Nhr_trpNtXKTwPnQLfd70VNbp4lDhnlXmgoen3nrOLRlOpngTnx-kOYcoDnDj3wtLmv5FvLndDamtozP85cwBD3hWLENcerTkbKlABQmRAkGZuIEsJ6-FLZA_c1f5dHCHznU139YBEgFs1tgqj7PJ78S6YZqDlp8kyVXUi3Kszdr12cLJ-vc2-e1ore9sCYXtUkvd0jeGmnCLNsc");'></div>
+<div class="p-4">
+<h3 class="font-bold text-lg">Echo Fest Posters</h3>
+<p class="text-sm text-text-light/70 dark:text-text-dark/70">Promotional poster series for a summer music festival.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="w-full py-16 md:py-24 bg-white dark:bg-gray-900/50" id="skills">
+<div class="container mx-auto px-4 md:px-6">
+<h2 class="text-3xl font-bold tracking-tighter text-center sm:text-4xl md:text-5xl mb-12 text-primary-darker dark:text-white">Skills</h2>
+<div class="max-w-4xl mx-auto flex flex-wrap justify-center gap-3">
+<span class="inline-block bg-primary-lighter/20 text-primary-darker dark:bg-primary-lighter/30 dark:text-white px-4 py-2 rounded-full text-sm font-medium">UI/UX Design</span>
+<span class="inline-block bg-primary-lighter/20 text-primary-darker dark:bg-primary-lighter/30 dark:text-white px-4 py-2 rounded-full text-sm font-medium">Branding</span>
+<span class="inline-block bg-primary-lighter/20 text-primary-darker dark:bg-primary-lighter/30 dark:text-white px-4 py-2 rounded-full text-sm font-medium">Illustration</span>
+<span class="inline-block bg-primary-lighter/20 text-primary-darker dark:bg-primary-lighter/30 dark:text-white px-4 py-2 rounded-full text-sm font-medium">Adobe Photoshop</span>
+<span class="inline-block bg-primary-lighter/20 text-primary-darker dark:bg-primary-lighter/30 dark:text-white px-4 py-2 rounded-full text-sm font-medium">Adobe Illustrator</span>
+<span class="inline-block bg-primary-lighter/20 text-primary-darker dark:bg-primary-lighter/30 dark:text-white px-4 py-2 rounded-full text-sm font-medium">Figma</span>
+<span class="inline-block bg-primary-lighter/20 text-primary-darker dark:bg-primary-lighter/30 dark:text-white px-4 py-2 rounded-full text-sm font-medium">Web Design</span>
+<span class="inline-block bg-primary-lighter/20 text-primary-darker dark:bg-primary-lighter/30 dark:text-white px-4 py-2 rounded-full text-sm font-medium">Print Design</span>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="w-full py-16 md:py-24" id="contact">
+<div class="container mx-auto px-4 md:px-6">
+<h2 class="text-3xl font-bold tracking-tighter text-center sm:text-4xl md:text-5xl mb-4 text-primary-darker dark:text-white">Get In Touch</h2>
+<p class="max-w-xl mx-auto text-center text-text-light/80 dark:text-text-dark/80 mb-12">Have a project in mind or just want to say hello? I'd love to hear from you.</p>
+<div class="max-w-xl mx-auto">
+<form class="grid grid-cols-1 gap-4">
+<input class="w-full p-3 rounded-lg border border-gray-300 dark:border-gray-700 bg-background-light dark:bg-background-dark focus:ring-2 focus:ring-primary-lighter focus:border-transparent" placeholder="Your Name" type="text"/>
+<input class="w-full p-3 rounded-lg border border-gray-300 dark:border-gray-700 bg-background-light dark:bg-background-dark focus:ring-2 focus:ring-primary-lighter focus:border-transparent" placeholder="Your Email" type="email"/>
+<textarea class="w-full p-3 rounded-lg border border-gray-300 dark:border-gray-700 bg-background-light dark:bg-background-dark focus:ring-2 focus:ring-primary-lighter focus:border-transparent" placeholder="Your Message" rows="5"></textarea>
+<button class="inline-flex items-center justify-center rounded-lg h-12 px-8 bg-primary-darker text-white text-base font-bold shadow-md hover:bg-primary-lighter transition-colors" type="submit">
+                                Send Message
+                            </button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-6 bg-white dark:bg-gray-900/50 border-t border-gray-200 dark:border-gray-800">
+<div class="container mx-auto px-4 md:px-6 flex flex-col md:flex-row items-center justify-between">
+<p class="text-sm text-text-light/70 dark:text-text-dark/70">© 2024 Uzair. All Rights Reserved.</p>
+<div class="flex gap-4 mt-4 md:mt-0">
+<a class="text-text-light/70 hover:text-primary-lighter dark:text-text-dark/70 dark:hover:text-primary-lighter transition-colors" data-alt="Social media icon for Twitter" href="#">
+<svg class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24"><path d="M22.46,6C21.69,6.35 20.86,6.58 20,6.69C20.88,6.16 21.56,5.32 21.88,4.31C21.05,4.81 20.13,5.16 19.16,5.36C18.37,4.5 17.26,4 16,4C13.65,4 11.73,5.92 11.73,8.29C11.73,8.63 11.77,8.96 11.84,9.27C8.28,9.09 5.11,7.38 3,4.79C2.63,5.42 2.42,6.16 2.42,6.94C2.42,8.43 3.17,9.75 4.33,10.5C3.62,10.5 2.96,10.3 2.38,10C2.38,10 2.38,10 2.38,10.03C2.38,12.11 3.86,13.85 5.82,14.24C5.46,14.34 5.08,14.39 4.69,14.39C4.42,14.39 4.15,14.36 3.89,14.31C4.43,16 6,17.26 7.89,17.29C6.43,18.45 4.58,19.13 2.56,19.13C2.22,19.13 1.88,19.11 1.54,19.07C3.44,20.29 5.7,21 8.12,21C16,21 20.33,14.46 20.33,8.79C20.33,8.6 20.33,8.42 20.32,8.23C21.16,7.63 21.88,6.87 22.46,6Z"></path></svg>
+</a>
+<a class="text-text-light/70 hover:text-primary-lighter dark:text-text-dark/70 dark:hover:text-primary-lighter transition-colors" data-alt="Social media icon for LinkedIn" href="#">
+<svg class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24"><path d="M19,3A2,2 0 0,1 21,5V19A2,2 0 0,1 19,21H5A2,2 0 0,1 3,19V5A2,2 0 0,1 5,3H19M18.5,18.5V13.2A3.26,3.26 0 0,0 15.24,9.94C14.39,9.94 13.4,10.43 13,11.11V10.28H10V18.5H13V13.07C13,12.21 13.25,11.43 14.31,11.43C15.36,11.43 15.5,12.31 15.5,13.07V18.5H18.5M6.88,8.56A1.68,1.68 0 0,0 8.56,6.88C8.56,6 8,5.44 7.22,5.44C6.44,5.44 5.88,6 5.88,6.88C5.88,7.76 6.44,8.56 7.22,8.56H7.22L6.88,8.56M8.27,18.5V10.28H5.5V18.5H8.27Z"></path></svg>
+</a>
+<a class="text-text-light/70 hover:text-primary-lighter dark:text-text-dark/70 dark:hover:text-primary-lighter transition-colors" data-alt="Social media icon for Dribbble" href="#">
+<svg class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24"><path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M16.1,4.1C18.9,5.7 20.8,8.6 21.4,12C20.6,11.9 18.2,11.2 16.2,12.5C14.2,13.9 13.1,16.2 12.6,17.9C12.3,18.8 12.1,19.8 12,20.8C8.8,20.3 6.2,18.3 4.9,15.7C5.1,15.5 5.3,15.3 5.4,15.2C8,13.4 9.9,10.2 10.3,7.5C10.5,6.4 10.2,5.2 9.7,4.3C11,3.5 14.2,3.1 16.1,4.1M4.6,12C4.6,12 4.6,11.9 4.6,11.9C4.9,8.5 6.4,5.6 8.5,3.6C7.1,4.8 5.8,6.5 5,8.4C4.1,10 4.2,11.8 4.6,12M17,19.3C16.9,17.9 17.2,16.5 17.8,15.2C18.4,13.9 19.3,13.1 20,12.8C20,14.6 18.8,17.4 17,19.3Z"></path></svg>
+</a>
+</div>
+</div>
+</footer>
+</div>
+</body></html>
